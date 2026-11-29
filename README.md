@@ -7,9 +7,9 @@ Most of what is here started as a real problem at home or at work, went through 
 ## Selected work
 
 ### [grocery-receipt-bot](https://github.com/lattamatic/grocery-receipt-bot)
-Send a photo of a grocery receipt in Telegram; every line item lands in a shared Google Sheet. A rebuild of a no-code workflow after its trial ended, with no new subscription.
-**Read:** [product case study](https://github.com/lattamatic/grocery-receipt-bot/blob/main/docs/PRODUCT.md) on the decisions, trade-offs and what testing changed.
-`Python` `Telegram` `Gemini vision` `Google Sheets`
+Send a photo of a grocery receipt in Telegram; every line item lands in a shared Google Sheet. It started as a rebuild of a no-code workflow after its trial ended, then became a team of five AI agents (reader, auditor, categoriser, bookkeeper and a concierge that talks to the user), built one agent per pull request while it stayed live, fully traced, on free tiers.
+**Read:** [product case study](https://github.com/lattamatic/grocery-receipt-bot/blob/main/docs/PRODUCT.md) on both versions: every decision and trade-off, and what testing changed, including the second model that made a correct reading worse.
+`Python` `Telegram` `LangGraph` `Langfuse` `Gemini` `Qwen on Groq` `Google Sheets`
 
 ### [mobile-store-locator-ux-rebuild](https://github.com/lattamatic/mobile-store-locator-ux-rebuild)
 A Product Owner case study and working prototype for a retail store locator where most traffic is mobile: problem statement, business context, KPIs and a rebuilt map-first flow.
@@ -32,6 +32,7 @@ A small browser game, and a write-up of what I fixed when I came back to my firs
 - **Start from the user's job, not the feature list.** Each project above names who it is for and what it deliberately leaves out.
 - **Prototype early.** A no-code or throwaway version first, to test the habit before investing in the build.
 - **Design the failure state.** When something cannot be perfect, make the error visible and recoverable.
+- **Measure before changing.** Instrument first, so the next decision is a number to watch rather than an opinion.
 - **Build with AI assistants, review like a tech lead.** Changes arrive as pull requests with their test status; I decide what ships.
 
 ## Find me
